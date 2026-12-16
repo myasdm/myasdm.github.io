@@ -166,7 +166,7 @@
   .journal-heading h1 { font-size: 42px; }
   .journal-layout { display: grid; grid-template-columns: 270px minmax(0, 1fr); gap: 58px; padding-block: 40px 80px; }
   .journal-sidebar { border-right: 1px solid hsl(var(--border)); padding-right: 25px; align-self: start; position: sticky; top: 120px; max-height: calc(100dvh - 140px); overflow-y: auto; }
-  .article-select { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; align-items: start; justify-content: start; width: 100%; max-width: 100%; height: auto !important; min-height: 0; padding: 14px 8px; text-align: left; white-space: normal !important; overflow: visible; border-radius: 0; border-left: 2px solid transparent; }
+  .article-select { display: grid; grid-template-columns: 38px minmax(0, 1fr); gap: 12px; align-items: start; justify-content: start; width: 100%; max-width: 100%; height: auto !important; min-height: 0; padding: 14px 8px !important; text-align: left; white-space: normal !important; overflow: visible; border-radius: 0; border-left: 2px solid transparent; }
   .article-select + .article-select { margin-top: 4px; }
   .article-select:hover { background: hsl(var(--secondary)); color: hsl(var(--foreground)); }
   .article-select time { font-size: 10px; font-family: var(--font-mono); color: hsl(var(--muted-foreground)); padding-top: 3px; }
